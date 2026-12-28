@@ -3,7 +3,7 @@
 // scripts/build-insights.mjs, which writes one finished page per article to insights/<slug>.html.
 import { categoryById, published, AUTHOR, categoryLabel, CATEGORIES, readingTime, fmtDate, esc, inline } from "./insights.js";
 
-export const SITE = "https://main.dbthjbi29n1oo.amplifyapp.com";
+export const SITE = "https://gibsonnyendwa.com";
 export const articleURL = a => `${SITE}/insights/${a.slug}.html`;
 const href = slug => `${esc(slug)}.html`;
 const safeURL = u => /^https?:\/\//i.test(u || "") ? esc(u) : "";

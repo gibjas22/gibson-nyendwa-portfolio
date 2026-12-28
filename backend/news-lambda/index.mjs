@@ -84,7 +84,7 @@ export const handler = async (event = {}) => {
   if (hit && Date.now() - hit.at < TTL_MS) return respond(200, hit.body);
   try {
     const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 6000);
-    const res = await fetch(BASE + sec.feed, { signal: ctrl.signal, headers: { "user-agent": "GibsonNyendwaPortfolio/1.0 (+https://main.dbthjbi29n1oo.amplifyapp.com)" } });
+    const res = await fetch(BASE + sec.feed, { signal: ctrl.signal, headers: { "user-agent": "GibsonNyendwaPortfolio/1.0 (+https://gibsonnyendwa.com)" } });
     clearTimeout(timer);
     if (!res.ok) throw new Error("feed status " + res.status);
     const items = parse(await res.text(), sec.allow);

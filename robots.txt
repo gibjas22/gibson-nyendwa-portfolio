@@ -1,3 +1,20 @@
+# gibsonnyendwa.com: every page here is public and may be crawled and indexed.
 User-agent: *
 Allow: /
-Sitemap: https://main.dbthjbi29n1oo.amplifyapp.com/sitemap.xml
+
+# Search and AI answer engines are welcome. Listed by name so the intent is clear.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://gibsonnyendwa.com/sitemap.xml
+# A plain-text summary of this site for AI assistants: https://gibsonnyendwa.com/llms.txt
+# IndexNow key file: /aac3e2e1e07fb3c9ec71ebc4e1757056.txt

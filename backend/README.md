@@ -25,7 +25,7 @@ SES will only send from an address it has verified.
 4. **Configuration**, **Environment variables**, add:
    - `TO_EMAIL` = `info@gcmarketingsupport.co`
    - `FROM_EMAIL` = `info@gcmarketingsupport.co`
-   - `ALLOW_ORIGIN` = `https://main.dbthjbi29n1oo.amplifyapp.com`
+   - `ALLOW_ORIGIN` = `https://gibsonnyendwa.com`
 5. **Configuration**, **General configuration**, timeout **10 seconds**.
 6. **Configuration**, **Permissions**, click the execution role name. In IAM, **Add permissions**, **Create inline policy**, JSON:
 
@@ -49,7 +49,7 @@ SES will only send from an address it has verified.
 2. **Add integration**, Lambda, choose `portfolio-contact`. API name `portfolio-contact-api`. **Next**.
 3. Routes: method **POST**, path `/contact`, integration the Lambda. Add a second route **OPTIONS** `/contact` with the same integration. **Next**.
 4. Stage: `$default`, auto-deploy on. **Create**.
-5. Open the API, **CORS**: Access-Control-Allow-Origin `https://main.dbthjbi29n1oo.amplifyapp.com`, Allow-Headers `content-type`, Allow-Methods `POST, OPTIONS`. Save.
+5. Open the API, **CORS**: Access-Control-Allow-Origin `https://gibsonnyendwa.com`, Allow-Headers `content-type`, Allow-Methods `POST, OPTIONS`. Save.
 6. **Throttling** (left menu, under the stage): default route throttling **Burst 5**, **Rate 2** requests per second. That is the rate limit; nobody fills a contact form faster than that.
 7. Copy the **Invoke URL**. The endpoint is `<Invoke URL>/contact`.
 

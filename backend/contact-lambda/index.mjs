@@ -5,7 +5,7 @@
 // Environment variables (set in the Lambda console):
 //   TO_EMAIL     where enquiries land                 e.g. info@gcmarketingsupport.co
 //   FROM_EMAIL   SES-verified sender                  e.g. info@gcmarketingsupport.co
-//   ALLOW_ORIGIN the site origin                      e.g. https://main.dbthjbi29n1oo.amplifyapp.com
+//   ALLOW_ORIGIN the site origin                      e.g. https://gibsonnyendwa.com
 //
 // Protections: field validation and length limits, a honeypot field, a minimum fill time,
 // and API Gateway throttling (set on the route). No credentials live in the frontend.
@@ -15,7 +15,7 @@ import { SESv2Client, SendEmailCommand } from "@aws-sdk/client-sesv2";
 const ses = new SESv2Client({});
 const TO = process.env.TO_EMAIL;
 const FROM = process.env.FROM_EMAIL;
-const ORIGIN = process.env.ALLOW_ORIGIN || "https://main.dbthjbi29n1oo.amplifyapp.com";
+const ORIGIN = process.env.ALLOW_ORIGIN || "https://gibsonnyendwa.com";
 
 const LIMITS = { name: 100, email: 254, phone: 30, type: 60, message: 2000 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

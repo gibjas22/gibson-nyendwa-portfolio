@@ -3,14 +3,14 @@
 // The pages are committed, so Amplify still serves plain files with no build step.
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const { projects } = await import(join(root, "js/projects.js"));
-const { caseHTML, esc } = await import(join(root, "js/case-render.js"));
+const { projects } = await import(pathToFileURL(join(root, "js/projects.js")).href);
+const { caseHTML, esc } = await import(pathToFileURL(join(root, "js/case-render.js")).href);
 
-const SITE = "https://main.dbthjbi29n1oo.amplifyapp.com";
+const SITE = "https://gibsonnyendwa.com";
 const template = readFileSync(join(root, "project.html"), "utf8");
 
 // Every relative URL in the page gains ../ because the pages live one folder down.

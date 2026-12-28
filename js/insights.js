@@ -201,7 +201,7 @@ export const articles = [
         "Write down the facts, with the date, time, place and the child's own words.",
         "Report to your DSL straight away, and call 999 if a child is in immediate danger."
       ] },
-      { p: "Safeguarding is everyone's responsibility. Staying curious and understanding the thresholds of need helps make sure children get the right help at the right time. You can watch the original video below, and if you support young people with SEND through change, you may also find [why I created SEND Life Transition](https://main.dbthjbi29n1oo.amplifyapp.com/insights/send-life-transition-digital-wellbeing-support.html) useful." }
+      { p: "Safeguarding is everyone's responsibility. Staying curious and understanding the thresholds of need helps make sure children get the right help at the right time. You can watch the original video below, and if you support young people with SEND through change, you may also find [why I created SEND Life Transition](https://gibsonnyendwa.com/insights/send-life-transition-digital-wellbeing-support.html) useful." }
     ],
     sources: [
       { text: "Foundations of Safeguarding and Thresholds of Need (YouTube, 29 June 2026), the source video for this article", url: "https://www.youtube.com/watch?v=qxrz39TA9Vs" },
@@ -254,7 +254,7 @@ export const articles = [
         "Use the What's On panel at the top of my Insights page for the latest local headlines.",
         "Pick one independent venue you have not tried yet, and go this month."
       ] },
-      { p: "Know a Birmingham event, venue or independent business that deserves a mention? [Get in touch](https://main.dbthjbi29n1oo.amplifyapp.com/index.html#contact) and I will consider it for a future guide." }
+      { p: "Know a Birmingham event, venue or independent business that deserves a mention? [Get in touch](https://gibsonnyendwa.com/index.html#contact) and I will consider it for a future guide." }
     ],
     sources: [
       { text: "B:Music: Live music in Birmingham is back (charity responsible for Symphony Hall and Town Hall)", url: "https://bmusic.co.uk/news/live-music-in-birmingham-is-back" },
@@ -454,6 +454,6 @@ export const fmtDate = iso => new Date(iso + "T00:00:00").toLocaleDateString("en
 export const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 // Inline links only: [text](https://...) after escaping, so nothing else is treated as HTML.
 // Links to this site open in the same tab; links elsewhere open in a new tab.
-const OWN = "https://main.dbthjbi29n1oo.amplifyapp.com/";
+const OWN = "https://gibsonnyendwa.com/";
 export const inline = s => esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, text, url) =>
   url.startsWith(OWN) ? `<a href="${url}">${text}</a>` : `<a href="${url}" target="_blank" rel="noopener">${text}</a>`);

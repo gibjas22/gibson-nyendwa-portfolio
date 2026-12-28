@@ -11,7 +11,7 @@ Static HTML, CSS and ES modules, no build step, hosted on AWS Amplify Hosting.
 - Do not change the Amplify app `gibson-nyendwa-portfolio` or its build settings unless asked.
 - Never print, store or commit credentials, tokens or account secrets. Mask the account ID in anything shared publicly.
 - Visitor-facing text: British English, no em dashes, no invented facts, credentials or testimonials.
-- Live site: https://main.dbthjbi29n1oo.amplifyapp.com
+- Live site: https://gibsonnyendwa.com
 - Record notable changes in `BUILD-LOG.md`.
 - Guidance level: high (Gibson is new to AWS, chosen 30 October 2026). Explain what each AWS step does and why before doing it, name the service and Region involved, and say what it could cost.
 

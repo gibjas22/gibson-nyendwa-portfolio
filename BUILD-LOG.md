@@ -1,3 +1,20 @@
+## 28 December 2026: custom domain and search visibility (branch `seo/custom-domain-indexing`)
+
+**What changed**
+- The site now lives at `https://gibsonnyendwa.com` (root and `www`), attached to the Amplify app with an Amplify-managed certificate. DNS stays at Hostinger; email records were not touched.
+- Every canonical link, Open Graph address, structured-data address, share link, `robots.txt` and `sitemap.xml` now uses `https://gibsonnyendwa.com` instead of the Amplify address, so search engines index the real domain.
+- Home page: a descriptive title and description, and structured data linking a WebSite, ProfilePage, Person and the Gibcom Marketing Support organisation.
+- FAQ page: FAQPage structured data generated from the 22 questions already on the page.
+- Clearer titles on Insights, What's On and the legal pages.
+- Sitemap: Insights hub and What's On added, dates refreshed.
+- `robots.txt` names the search and AI answer crawlers that are welcome. New `llms.txt` gives AI assistants a plain-text summary of the site, using only facts already published here.
+- IndexNow key file added so Bing can be told about new and changed pages.
+- `scripts/build-insights.mjs` and `scripts/build-projects.mjs` now run on Windows (file URLs for imports).
+
+**Still to do**
+- API Gateway CORS for the What's On feed still names the Amplify address, so the live headlines fall back to the static card on the new domain until it is updated.
+- Redirect `www` and the Amplify address to `https://gibsonnyendwa.com`.
+
 ## 3 November 2026: site review fixes (branch `site-review-fixes`)
 
 **What changed**

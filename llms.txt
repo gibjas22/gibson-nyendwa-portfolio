@@ -1,0 +1,54 @@
+# Gibson Nyendwa
+
+> Gibson Nyendwa is an educator, agency founder, psychology student and musician based in Birmingham, UK. He builds websites and AI systems for small businesses, supports young people with Special Educational Needs and Disabilities (SEND), and makes music as The Unsaid Sound. This is his personal website.
+
+Key facts, all stated on the site:
+
+- Based in Birmingham, West Midlands, UK.
+- Founder and Director of Gibcom Marketing Support Ltd, a Birmingham digital marketing and cybersecurity agency for small businesses. Trading since March 2016, a registered company since January 2019, working from the Colmore Building in Birmingham. Agency website: https://gcmarketingsupport.co.uk
+- Tutor Assistant and Support Worker at Argent College (Ruskin Mill Trust) in Birmingham's Jewellery Quarter. Has worked with children and young people since December 2006.
+- Security credentials: ISO/IEC 27001:2022 (BSI), BCS CISMP, CompTIA Security+, Google Cybersecurity Professional Certificate, CAPSLOCK Certified Cyber Security Practitioner. Member of BCS, The Chartered Institute for IT (MBCS).
+- Studying a BA in Psychology (Atlantic International University) and a Level 3 Award in Education and Training.
+- Creator of SEND Life Transition, a free YouTube channel and podcast supporting young people with SEND as they move from school to college.
+- Writes and produces music as The Unsaid Sound, including the release Invincible Battles.
+
+What people contact Gibson about: websites, search and marketing for a small business; cybersecurity for a small business; SEND education and support work; music; speaking, teaching and collaboration.
+
+## Main pages
+
+- [Home](https://gibsonnyendwa.com/): introduction, selected work, an interactive mixing desk that tells his story in seven channels, career history, skills and contact.
+- [Frequently asked questions](https://gibsonnyendwa.com/faq.html): short answers about Gibson, AI and automation, digital marketing, cybersecurity, SEND and inclusive education, music, and contact, booking and privacy.
+- [Insights](https://gibsonnyendwa.com/insights/): articles on technology, marketing, inclusive education and creativity.
+- [What's On in Birmingham](https://gibsonnyendwa.com/insights/whats-on.html): local headlines and events.
+
+## Case studies
+
+- [Gibcom Marketing Support](https://gibsonnyendwa.com/projects/gibcom.html): a Birmingham digital marketing and cybersecurity agency for small businesses, trading since 2016.
+- [Birmingham Local Biz Support](https://gibsonnyendwa.com/projects/blbs.html): a free directory for West Midlands businesses, founded in 2021.
+- [Clara, the Gibcom inbound line](https://gibsonnyendwa.com/projects/clara.html): an AI voice assistant, in development, designed to answer enquiries, qualify them and book callbacks.
+- [AIBOS Command Centre](https://gibsonnyendwa.com/projects/aibos.html): a governed executive command centre in Obsidian, built with AI coding agents.
+- [SEND Life Transition](https://gibsonnyendwa.com/projects/sendlife.html): a YouTube channel and podcast for families navigating transition for young people with SEND.
+- [This portfolio](https://gibsonnyendwa.com/projects/portfolio.html): built for the AWS Student Builder Challenge and hosted on AWS Amplify.
+- [The Unsaid Sound](https://gibsonnyendwa.com/projects/unsaid.html): original music in ambient electronica, cinematic bass and introspective lo-fi.
+
+## Articles
+
+- [Phishing and Fake Invoices: A Plain-English Checklist for Small Businesses](https://gibsonnyendwa.com/insights/phishing-fake-invoices-small-business-checklist.html)
+- [Google Business Profile: Getting the Basics Right for a Birmingham Small Business](https://gibsonnyendwa.com/insights/google-business-profile-basics-birmingham.html)
+- [Using AI Tools in a Small Business Without Putting Customer Data at Risk](https://gibsonnyendwa.com/insights/ai-tools-small-business-data-protection.html)
+- [SEND Life Transition: Free Wellbeing Support for the Move to College](https://gibsonnyendwa.com/insights/send-life-transition-digital-wellbeing-support.html)
+- [Safeguarding and Thresholds of Need in Birmingham: A Practical Guide for Staff](https://gibsonnyendwa.com/insights/safeguarding-thresholds-of-need-birmingham.html)
+- [What's On in Birmingham: A Guide to Discovering Local Events and Experiences](https://gibsonnyendwa.com/insights/whats-on-in-birmingham-guide.html)
+
+## Contact
+
+- [Contact form and email](https://gibsonnyendwa.com/#contact)
+- [Book a 30-minute call](https://calendly.com/gcmarketingsupportbookings/discovery-call)
+- [LinkedIn](https://www.linkedin.com/in/gibson-nyendwa-uk/)
+
+## Elsewhere
+
+- [SEND Life Transition on YouTube](https://www.youtube.com/@SENDLifeTransition)
+- [The Unsaid Sound on YouTube](https://www.youtube.com/@theUnsaidSoundMusic)
+- [The Unsaid Sound on SoundCloud](https://soundcloud.com/theunsaidsoundmusic)
+- [GitHub](https://github.com/gibjas22)

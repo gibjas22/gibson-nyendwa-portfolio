@@ -2,7 +2,7 @@
 
 My personal portfolio, built for the **AWS Student Builder Challenge 2026** and hosted on **AWS Amplify Hosting**.
 
-**Live site:** https://main.dbthjbi29n1oo.amplifyapp.com
+**Live site:** https://gibsonnyendwa.com
 
 ## What it is
 

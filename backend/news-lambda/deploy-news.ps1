@@ -12,7 +12,7 @@ $FeedBase   = "https://www.birminghammail.co.uk"
 # Sections served by the Lambda (must match SECTIONS in index.mjs). What's On is the primary one.
 $Feeds      = [ordered]@{ "whats-on" = "/whats-on/?service=rss"; "food-drink" = "/whats-on/food-drink-news/?service=rss"; "family" = "/whats-on/family-kids-news/?service=rss"; "music" = "/whats-on/music-nightlife-news/?service=rss"; "news" = "/news/?service=rss" }
 $Source     = "Birmingham Live"
-$Origin     = "https://main.dbthjbi29n1oo.amplifyapp.com"
+$Origin     = "https://gibsonnyendwa.com"
 $Fn         = "portfolio-news"
 $RoleName   = "portfolio-news-role"
 $ApiName    = "portfolio-news-api"

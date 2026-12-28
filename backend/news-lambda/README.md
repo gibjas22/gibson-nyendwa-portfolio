@@ -52,7 +52,7 @@ API Gateway → Create API → HTTP API → Build
 - Stage: `$default`, auto-deploy on
 
 CORS (left menu):
-- Access-Control-Allow-Origin: `https://main.dbthjbi29n1oo.amplifyapp.com`
+- Access-Control-Allow-Origin: `https://gibsonnyendwa.com`
 - Access-Control-Allow-Methods: `GET`
 - Max age: `3600`
 
@@ -70,7 +70,7 @@ Commit and push. The site's security policy already allows `*.execute-api.eu-wes
 ## Option B: ask Claude Code (it uses your gibson-admin session via the AWS MCP Server)
 In `C:\Users\gibso\gibson-nyendwa-portfolio`, run `claude` and paste:
 
-> Deploy backend/news-lambda as described in backend/news-lambda/README.md, Option A, in eu-west-2: Lambda `portfolio-news` (Node.js 20, arm64, 10 s, 128 MB, the four environment variables), HTTP API `portfolio-news-api` with GET /news, CORS limited to https://main.dbthjbi29n1oo.amplifyapp.com and throttling burst 10 rate 5. Show me the plan and wait for my approval before creating anything. Then test the endpoint and tell me the Invoke URL.
+> Deploy backend/news-lambda as described in backend/news-lambda/README.md, Option A, in eu-west-2: Lambda `portfolio-news` (Node.js 20, arm64, 10 s, 128 MB, the four environment variables), HTTP API `portfolio-news-api` with GET /news, CORS limited to https://gibsonnyendwa.com and throttling burst 10 rate 5. Show me the plan and wait for my approval before creating anything. Then test the endpoint and tell me the Invoke URL.
 
 Approve only the resources listed above.
 
