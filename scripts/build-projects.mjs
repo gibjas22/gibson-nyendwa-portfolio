@@ -20,6 +20,17 @@ const rebase = html => html
     const t = part.trim(); return /^(https?:|\/)/.test(t) ? t : "../" + t;
   }).join(", ")}"`);
 
+// Structured data for one case study: what the page is, who wrote it, what it is about, and where it sits.
+const me = { "@type": "Person", "@id": `${SITE}/#person`, name: "Gibson Nyendwa", url: `${SITE}/` };
+const caseLd = (p, url, image, title) => ({ "@context": "https://schema.org", "@graph": [
+  { "@type": "Article", "@id": `${url}#article`, headline: title, name: p.title, description: p.summary, url, mainEntityOfPage: url, image,
+    inLanguage: "en-GB", author: me, publisher: me, isPartOf: { "@id": `${SITE}/#website` },
+    about: Object.assign({ "@type": "CreativeWork", name: p.title, description: p.summary, creator: me }, p.live ? { url: p.live } : {}) },
+  { "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+    { "@type": "ListItem", position: 2, name: "Work", item: `${SITE}/#projects` },
+    { "@type": "ListItem", position: 3, name: p.title, item: url } ] } ] });
+
 mkdirSync(join(root, "projects"), { recursive: true });
 const urls = [];
 for (const p of projects) {
@@ -30,12 +41,15 @@ for (const p of projects) {
   const head = `<title>${esc(title)}</title>
   <meta name="description" content="${esc(p.summary)}">
   <link rel="canonical" href="${url}">
+  <meta property="og:site_name" content="Gibson Nyendwa">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:type" content="article">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(p.summary)}">
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="${image}">
-  <meta name="twitter:card" content="summary_large_image">`;
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">${JSON.stringify(caseLd(p, url, image, title)).replace(/</g, "\\u003c")}</script>`;
   let html = template
     .replace(/<title>[\s\S]*?<meta name="description"[^>]*>/, head)
     .replace(/<article id="case-body">[\s\S]*?<\/article>\s*<noscript>[\s\S]*?<\/noscript>/,

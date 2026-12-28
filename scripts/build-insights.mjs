@@ -52,6 +52,25 @@ for (const a of published()) {
   console.log("wrote insights/" + a.slug + ".html");
 }
 
+// Keep the Insights hub's structured data in step: one list of the published articles.
+{
+  const hubPath = join(root, "insights/index.html");
+  const hubLd = { "@context": "https://schema.org", "@graph": [
+    { "@type": "CollectionPage", "@id": `${SITE}/insights/#page`, url: `${SITE}/insights/`, name: "Insights and What's On in Birmingham", inLanguage: "en-GB",
+      isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#person` },
+      mainEntity: { "@type": "ItemList", itemListElement: published().map((a, i) => ({ "@type": "ListItem", position: i + 1, name: a.title, url: headMeta(a).url })) } },
+    { "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: "Insights", item: `${SITE}/insights/` } ] } ] };
+  const tag = `<script type="application/ld+json" id="hub-ld">${JSON.stringify(hubLd).replace(/</g, "\\u003c")}</script>`;
+  let hub = readFileSync(hubPath, "utf8");
+  hub = /<script type="application\/ld\+json" id="hub-ld">[\s\S]*?<\/script>/.test(hub)
+    ? hub.replace(/<script type="application\/ld\+json" id="hub-ld">[\s\S]*?<\/script>/, () => tag)
+    : hub.replace('  <link rel="icon"', () => `  ${tag}\n  <link rel="icon"`);
+  writeFileSync(hubPath, hub);
+  console.log("insights hub structured data updated");
+}
+
 // Keep the sitemap's article entries in step.
 const smPath = join(root, "sitemap.xml");
 let sm = readFileSync(smPath, "utf8")

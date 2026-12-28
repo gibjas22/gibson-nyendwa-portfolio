@@ -118,9 +118,11 @@ export function headMeta(a) {
 
 export function ldJSON(a) {
   const { url, desc, image } = headMeta(a);
-  const ld = { "@context": "https://schema.org", "@type": "BlogPosting", headline: a.title, description: desc, datePublished: a.published,
-    author: { "@type": "Person", name: a.author || AUTHOR.name, url: `${SITE}/` },
-    publisher: { "@type": "Person", name: AUTHOR.name, url: `${SITE}/` },
+  const me = { "@type": "Person", "@id": `${SITE}/#person`, name: AUTHOR.name, url: `${SITE}/` };
+  const ld = { "@type": "BlogPosting", "@id": `${url}#article`, headline: a.title, description: desc, datePublished: a.published,
+    author: a.author && a.author !== AUTHOR.name ? { "@type": "Person", name: a.author } : me,
+    publisher: me, isPartOf: { "@id": `${SITE}/#website` },
+    articleSection: categoryLabel(a.category), keywords: (a.tags || []).join(", ") || undefined,
     url, mainEntityOfPage: url, image, inLanguage: "en-GB" };
   if (a.updated) ld.dateModified = a.updated;
   if (a.video) {
@@ -130,5 +132,9 @@ export function ldJSON(a) {
       thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, uploadDate: v.published, duration: isoLen(v.seconds),
       embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: watch };
   }
-  return ld;
+  const crumbs = { "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+    { "@type": "ListItem", position: 2, name: "Insights", item: `${SITE}/insights/` },
+    { "@type": "ListItem", position: 3, name: a.title, item: url } ] };
+  return { "@context": "https://schema.org", "@graph": [ld, crumbs] };
 }

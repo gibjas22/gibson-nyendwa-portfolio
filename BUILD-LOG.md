@@ -1,3 +1,13 @@
+## 28 December 2026: structured data, social previews and old addresses (branch `seo/structured-data-previews`)
+
+**What changed**
+- Case studies: each page now carries Article and BreadcrumbList structured data, written by `scripts/build-projects.mjs`.
+- Articles: the author and publisher now point at the site's one Person record, with the article section, tags and a breadcrumb trail.
+- Insights hub: a CollectionPage listing the published articles, kept in step by `scripts/build-insights.mjs`.
+- Social previews: the home page, FAQ and Insights hub share titles and descriptions now match their search titles; site name and locale added.
+- Amplify redirects send the old WordPress addresses that still have a counterpart (about, contact, blog, cookie and privacy pages) to the matching page here. Old pages with no counterpart correctly return 404.
+- The news API now accepts requests from `https://gibsonnyendwa.com`; `www` and the Amplify address redirect to the main domain.
+
 ## 28 December 2026: custom domain and search visibility (branch `seo/custom-domain-indexing`)
 
 **What changed**
@@ -11,9 +21,6 @@
 - IndexNow key file added so Bing can be told about new and changed pages.
 - `scripts/build-insights.mjs` and `scripts/build-projects.mjs` now run on Windows (file URLs for imports).
 
-**Still to do**
-- API Gateway CORS for the What's On feed still names the Amplify address, so the live headlines fall back to the static card on the new domain until it is updated.
-- Redirect `www` and the Amplify address to `https://gibsonnyendwa.com`.
 
 ## 3 November 2026: site review fixes (branch `site-review-fixes`)
 
