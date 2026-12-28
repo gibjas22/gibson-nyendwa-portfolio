@@ -1,3 +1,8 @@
+## 28 December 2026: site icons (branch `seo/favicon`)
+
+**What changed**
+- Added `favicon.ico` (16, 32 and 48 px), `apple-touch-icon.png` (180 px) and `assets/img/icon-192.png`, drawn from the existing `assets/img/favicon.svg`, and linked them from every page. Browsers, phone home screens and search results that do not use SVG icons now show the site icon.
+
 ## 28 December 2026: services page (branch `seo/services-page`)
 
 **What changed**
