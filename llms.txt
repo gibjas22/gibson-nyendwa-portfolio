@@ -17,6 +17,7 @@ What people contact Gibson about: websites, search and marketing for a small bus
 ## Main pages
 
 - [Home](https://gibsonnyendwa.com/): introduction, selected work, an interactive mixing desk that tells his story in seven channels, career history, skills and contact.
+- [Services](https://gibsonnyendwa.com/services.html): what Gibson and Gibcom Marketing Support do for small businesses in Birmingham and the West Midlands: websites and search, cybersecurity, AI systems, and SEND education, speaking and collaboration.
 - [Frequently asked questions](https://gibsonnyendwa.com/faq.html): short answers about Gibson, AI and automation, digital marketing, cybersecurity, SEND and inclusive education, music, and contact, booking and privacy.
 - [Insights](https://gibsonnyendwa.com/insights/): articles on technology, marketing, inclusive education and creativity.
 - [What's On in Birmingham](https://gibsonnyendwa.com/insights/whats-on.html): local headlines and events.

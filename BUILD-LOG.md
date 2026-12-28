@@ -1,3 +1,10 @@
+## 28 December 2026: services page (branch `seo/services-page`)
+
+**What changed**
+- New `services.html`: what Gibson and Gibcom do for small businesses in Birmingham and the West Midlands (websites and search, cybersecurity, AI systems, SEND education and speaking), how the work is done, five direct answers and a call to action. Every statement is taken from text already on the site.
+- Service, breadcrumb and question structured data on the page.
+- A Services link in every page footer and the home page list; sitemap and `llms.txt` updated.
+
 ## 28 December 2026: structured data, social previews and old addresses (branch `seo/structured-data-previews`)
 
 **What changed**
