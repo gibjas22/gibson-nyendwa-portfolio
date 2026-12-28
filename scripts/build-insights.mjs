@@ -74,7 +74,7 @@ for (const a of published()) {
 // Keep the sitemap's article entries in step.
 const smPath = join(root, "sitemap.xml");
 let sm = readFileSync(smPath, "utf8")
-  .replace(/\s*<url><loc>[^<]*\/insights\/(article\.html\?slug=[^<]*|[a-z0-9-]+\.html)<\/loc>(<lastmod>[^<]*<\/lastmod>)?<\/url>/g, "");
+  .replace(/\s*<url><loc>[^<]*\/insights\/(article\.html\?slug=[^<]*|(?!whats-on\.html)[a-z0-9-]+\.html)<\/loc>(<lastmod>[^<]*<\/lastmod>)?<\/url>/g, "");
 sm = sm.replace("</urlset>", urls.map(u => `  <url><loc>${u.url}</loc><lastmod>${u.lastmod}</lastmod></url>`).join("\n") + "\n</urlset>");
 writeFileSync(smPath, sm);
 console.log(`sitemap updated (${SITE})`);
